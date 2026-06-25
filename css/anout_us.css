@@ -1,0 +1,187 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #f4f8f5;
+    color: #2f3b2f;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+header{
+    width: 100%;
+    height: 90px;
+    background: #dbe9dc;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* LOGO */
+
+header a img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* TITLE */
+
+header h2{
+    color: #4d7155;
+    font-size: 30px;
+    margin-left: 15px;
+    margin-right: auto;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+
+header ul{
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+header ul li a{
+    text-decoration: none;
+    color: #2f3b2f;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+header ul li a:hover{
+    color: #6b9b74;
+}
+
+/* MAIN SECTION */
+
+main{
+    width: 100%;
+    min-height: 85vh;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+/* HEADING */
+
+main h1{
+    font-size: 52px;
+    color: #4d7155;
+    margin-bottom: 35px;
+}
+
+/* PARAGRAPHS */
+
+main p{
+    background: white;
+    margin: 30px auto;
+    padding: 35px;
+    max-width: 1100px;
+    border-radius: 22px;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #555;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.4s;
+}
+
+main p:hover{
+    transform: translateY(-6px);
+}
+
+/* FOOTER */
+
+footer{
+    background: #dbe9dc;
+    padding: 25px;
+}
+
+footer ul{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    list-style: none;
+}
+
+footer ul li a{
+    text-decoration: none;
+    color: #2f3b2f;
+    transition: 0.3s;
+}
+
+footer ul li a:hover{
+    color: #6b9b74;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px){
+
+    header{
+        padding: 0 25px;
+    }
+
+    header h2{
+        font-size: 24px;
+    }
+
+    header ul{
+        gap: 18px;
+    }
+
+    main h1{
+        font-size: 40px;
+    }
+
+    main p{
+        font-size: 16px;
+        padding: 25px;
+    }
+}
+
+@media(max-width: 700px){
+
+    header{
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    header h2{
+        margin: 0;
+    }
+
+    header ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main{
+        padding: 60px 6%;
+    }
+
+    main h1{
+        font-size: 32px;
+    }
+
+    main p{
+        padding: 22px;
+    }
+}
